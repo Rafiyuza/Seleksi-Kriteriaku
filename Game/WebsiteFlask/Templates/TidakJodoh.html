@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Tidak Jodoh</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #5e3875, #3b1d4c); /* Gradasi warna ungu dan pink */
+            background-size: cover;
+            background-attachment: fixed;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            background: linear-gradient(to left, #FBD3E9, #BB377D); /* Gradasi warna judul */
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            color: #FBD3E9; /* Warna pink lembut */
+        }
+
+        .ghost {
+            position: absolute;
+            top: 10%;
+            left: 50%;
+            transform: translate(-50%, 0);
+            width: 120px;
+            height: 120px;
+            background-color: rgba(236, 240, 241, 0.1);
+            border: 2px solid rgba(236, 240, 241, 0.3);
+            border-radius: 50%;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        img {
+            width: 13%;
+            max-height: 200px;
+            margin-top: 160px;
+            margin-bottom: 20px;
+            object-fit: contain;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        @keyframes float {
+            0% { transform: translate(-50%, 0) scale(1); }
+            50% { transform: translate(-50%, -20px) scale(1.05); }
+            100% { transform: translate(-50%, 0) scale(1); }
+        }
+
+        .btn {
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+            background-color: #ecf0f1;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease-in-out;
+            text-decoration: none; /* Menghapus garis bawah */
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn:hover {
+            background-color: #bdc3c7;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="ghost"></div>
+    <img src="/asset/form4.png" alt="Gambar Ilustrasi" /> <!-- Gambar dengan ukuran disesuaikan -->
+    <h1>Maaf, Anda Kurang Beruntung</h1>
+    <p>Mungkin kita emang belum cocok, semangat!</p>
+    <a href="/" class="btn">Kembali ke Halaman Utama</a>
+</body>
+</html>

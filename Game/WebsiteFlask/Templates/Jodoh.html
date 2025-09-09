@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Jodoh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to right, #5e3875, #3b1d4c); /* Gradasi ungu dan pink */
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        p {
+            font-size: 18px;
+            color: #FBD3E9; /* Warna pink lembut */
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        /* Tempat foto */
+        .photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: #fff;
+            margin-bottom: 20px;
+            overflow: hidden;
+            border: 5px solid #FBD3E9;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .message {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px 30px;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+            font-size: 16px;
+            color: #333;
+            width: 80%;
+            max-width: 500px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .cta-button {
+            padding: 15px 30px;
+            background-color: #5e3875; /* Warna yang sama dengan background */
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            text-decoration: none;
+        }
+
+        .cta-button:hover {
+            background-color: #3b1d4c; /* Warna yang sama dengan background saat hover */
+            transform: translateY(-4px);
+        }
+
+        .cta-button:focus {
+            outline: none;
+        }
+
+        .socials {
+            margin-top: 30px;
+        }
+
+        .socials a {
+            margin: 0 20px;
+            font-size: 30px;
+            color: #FBD3E9; /* Warna yang sama dengan teks "cie lulus seleksi" */
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .socials a:hover {
+            color: #e74c3c;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Tempat foto -->
+    <div class="photo">
+        <img src="/asset/foto1.jpg" alt="Foto Anda"> <!-- Gantilah dengan path foto Anda -->
+    </div>
+
+    <h1>Selamat! Kamu Termasuk Idamanku</h1>
+    <p>Cie lulus seleksi </p>
+
+    <div class="message">
+       Kalau merasa cocok denganku boleh difollow ig nya. 💛
+    </div>
+
+    <a href="/" class="cta-button">Kembali ke Halaman Utama</a>
+
+    <div class="socials">
+        <a href="https://www.instagram.com/rafiyuza" target="_blank">Instagram</a>
+    </div>
+
+</body>
+</html>
